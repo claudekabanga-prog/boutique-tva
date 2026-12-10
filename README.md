@@ -29,7 +29,7 @@ Où en sommes-nous : semaine 3 (pipeline CI).
 [ ] Build
 [ ] Tests en parallèle (unitaires et HTTP)
 [ ] Rapports JUnit
-[ ] Paramètres `DEPLOY_ENV` et un second paramètre
+[ ] Paramètres `DEPLOY\_ENV` et un second paramètre
 [ ] Artefacts avec fingerprint
 [ ] Image Docker `1.0.N`, seulement si le build est vert
 [ ] Push sur Docker Hub
@@ -51,7 +51,7 @@ Valeur invalide : `400`. Adresse inconnue : `404`.
 🚀 Lancer en local
 Prérequis : JDK 21.
 ```
-javac -d build/classes src/*.java test/*.java
+javac -d build/classes src/\*.java test/\*.java
 java -cp build/classes PrixServer 8090
 ```
 Puis ouvrir http://localhost:8090/health
@@ -66,7 +66,7 @@ Les rapports JUnit XML sont écrits dans `build/test-results/`.
 🐳 Docker
 Image publique : ckabanga/boutique-tva
 ```
-docker run -d -p 8081:8080 -e APP_VERSION=1.0.1 ckabanga/boutique-tva:1.0.1
+docker run -d -p 8081:8080 -e APP\_VERSION=1.0.1 ckabanga/boutique-tva:1.0.1
 ```
 Les images sont taguées `1.0.N` (N = numéro de build Jenkins), jamais `latest`.
 🧭 Environnements
@@ -81,16 +81,16 @@ e-mail de notification, nettoyage de l'espace de travail.
 Schéma du pipeline
 ```mermaid
 flowchart LR
-    A[Push GitHub] --> B[Build]
-    B --> C[Tests unitaires]
-    B --> D[Tests HTTP]
-    C --> E[Package jar]
+    A\[Push GitHub] --> B\[Build]
+    B --> C\[Tests unitaires]
+    B --> D\[Tests HTTP]
+    C --> E\[Package jar]
     D --> E
-    E --> F[Image Docker 1.0.N]
-    F --> G[Push Docker Hub]
-    G --> H[Staging 8081 + smoke test]
+    E --> F\[Image Docker 1.0.N]
+    F --> G\[Push Docker Hub]
+    G --> H\[Staging 8081 + smoke test]
     H --> I{Approbation}
-    I -->|oui| J[Production 8082]
+    I -->|oui| J\[Production 8082]
 ```
 📁 Structure du projet
 ```
