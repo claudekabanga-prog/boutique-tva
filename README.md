@@ -23,7 +23,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 
 **Où en sommes-nous : semaine 3 (pipeline CI).**
 
-### ⏳ Semaine 1 : idée et application (Responsable : Claude)
+### ✅ Semaine 1 : idée et application (Responsable : Claude)
 
 - [x] Application Java : calculs TTC, remise, total
 - [x] Serveur HTTP avec `/health` qui répond `OK`
@@ -31,7 +31,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 - [x] README avec le scénario
 - [x] Première pull request fusionnée
 - [x] Binôme ajouté en collaboratrice : Rihem (`rihemmajdoub-creator`)
-- [ ] Idée et scénario validés par l'enseignant
+- [x] Idée et scénario validés par l'enseignant
 
 ### ✅ Semaine 2 : tests et image (Responsable : Claude)
 
