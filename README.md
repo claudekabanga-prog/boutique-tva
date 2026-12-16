@@ -41,14 +41,14 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 
 ### ⏳ Semaine 3 : pipeline CI, fonctionnalités 1 à 8 (Responsable : Rihem)
 
-- [ ] Jenkinsfile dans Git, job « Pipeline script from SCM »
-- [ ] Build
-- [ ] Tests en parallèle (unitaires et HTTP)
-- [ ] Rapports JUnit
-- [ ] Paramètres `DEPLOY_ENV` et un second paramètre
-- [ ] Artefacts avec fingerprint
-- [ ] Image Docker `1.0.N`, seulement si le build est vert
-- [ ] Push sur Docker Hub
+- [x] Jenkinsfile dans Git, job « Pipeline script from SCM »
+- [x] Build
+- [x] Tests en parallèle (unitaires et HTTP)
+- [x] Rapports JUnit
+- [x] Paramètres `DEPLOY_ENV` et un second paramètre
+- [x] Artefacts avec fingerprint
+- [x] Image Docker `1.0.N`, seulement si le build est vert
+- [] Push sur Docker Hub
 
 ### ⏳ Semaine 4 : livraison continue, fonctionnalités 9 à 12 (Responsable : Claude)
 
