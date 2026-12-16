@@ -48,7 +48,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 - [x] Paramètres `DEPLOY_ENV` et un second paramètre
 - [x] Artefacts avec fingerprint
 - [x] Image Docker `1.0.N`, seulement si le build est vert
-- [] Push sur Docker Hub
+- [ ] Push sur Docker Hub
 
 ### ⏳ Semaine 4 : livraison continue, fonctionnalités 9 à 12 (Responsable : Claude)
 
