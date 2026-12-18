@@ -23,7 +23,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 
 **Où en sommes-nous : semaine 3 (pipeline CI).**
 
-### ⏳ Semaine 1 : idée et application (Responsable : Claude)
+### ✅ Semaine 1 : idée et application (Responsable : Claude)
 
 - [x] Application Java : calculs TTC, remise, total
 - [x] Serveur HTTP avec `/health` qui répond `OK`
@@ -31,7 +31,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 - [x] README avec le scénario
 - [x] Première pull request fusionnée
 - [x] Binôme ajouté en collaboratrice : Rihem (`rihemmajdoub-creator`)
-- [ ] Idée et scénario validés par l'enseignant
+- [x] Idée et scénario validés par l'enseignant
 
 ### ✅ Semaine 2 : tests et image (Responsable : Claude)
 
@@ -41,13 +41,13 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 
 ### ⏳ Semaine 3 : pipeline CI, fonctionnalités 1 à 8 (Responsable : Rihem)
 
-- [ ] Jenkinsfile dans Git, job « Pipeline script from SCM »
-- [ ] Build
-- [ ] Tests en parallèle (unitaires et HTTP)
-- [ ] Rapports JUnit
-- [ ] Paramètres `DEPLOY_ENV` et un second paramètre
-- [ ] Artefacts avec fingerprint
-- [ ] Image Docker `1.0.N`, seulement si le build est vert
+- [x] Jenkinsfile dans Git, job « Pipeline script from SCM »
+- [x] Build
+- [x] Tests en parallèle (unitaires et HTTP)
+- [x] Rapports JUnit
+- [x] Paramètres `DEPLOY_ENV` et un second paramètre
+- [x] Artefacts avec fingerprint
+- [x] Image Docker `1.0.N`, seulement si le build est vert
 - [ ] Push sur Docker Hub
 
 ### ⏳ Semaine 4 : livraison continue, fonctionnalités 9 à 12 (Responsable : Claude)
