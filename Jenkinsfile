@@ -69,22 +69,26 @@ pipeline {
                 stage('Tests Unitaires') {
                     steps {
                         script {
+                            def rc = 0
                             if (isUnix()) {
-                                sh 'java -cp build/classes PrixTest'
+                                rc = sh(returnStatus: true, script: 'java -cp build/classes PrixTest')
                             } else {
-                                bat 'java -cp build/classes PrixTest'
+                                rc = bat(returnStatus: true, script: 'java -cp build/classes PrixTest')
                             }
+                            if (rc != 0) { unstable('Tests unitaires en echec') }
                         }
                     }
                 }
                 stage('Tests HTTP') {
                     steps {
                         script {
+                            def rc = 0
                             if (isUnix()) {
-                                sh 'java -cp build/classes ServerTest'
+                                rc = sh(returnStatus: true, script: 'java -cp build/classes ServerTest')
                             } else {
-                                bat 'java -cp build/classes ServerTest'
+                                rc = bat(returnStatus: true, script: 'java -cp build/classes ServerTest')
                             }
+                            if (rc != 0) { unstable('Tests HTTP en echec') }
                         }
                     }
                 }
@@ -210,6 +214,12 @@ pipeline {
                  from: 'jenkins@boutique-tva.local',
                  subject: "Boutique TVA ${env.IMAGE_TAG} : ECHEC",
                  body: "Build ${env.BUILD_NUMBER} en echec. Voir ${env.BUILD_URL}console"
+        }
+        unstable {
+            mail to: 'claude.kabanga@horizon-university.tn',
+                 from: 'jenkins@boutique-tva.local',
+                 subject: "Boutique TVA ${env.IMAGE_TAG} : INSTABLE (tests en echec)",
+                 body: "Build ${env.BUILD_NUMBER} instable : aucune image construite. Voir ${env.BUILD_URL}"
         }
         always {
             cleanWs()
