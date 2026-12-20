@@ -11,4 +11,7 @@ COPY build/boutique-tva.jar app.jar
 
 # L'application ecoute sur le port 8080 dans le conteneur
 EXPOSE 8080
+# Docker verifie toutes les 30 s que /health repond
+HEALTHCHECK --interval=30s --timeout=3s --start-period=10s --retries=3 \
+CMD curl -f http://localhost:8080/health || exit 1
 CMD ["java", "-jar", "app.jar"]
