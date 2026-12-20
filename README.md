@@ -39,7 +39,7 @@ Chaque changement doit donc être testé automatiquement, puis ne passer en prod
 - [x] 5 tests HTTP qui passent (`ServerTest`)
 - [x] `docker build` et `docker run` à la main
 
-### ⏳ Semaine 3 : pipeline CI, fonctionnalités 1 à 8 (Responsable : Rihem)
+### ✅ Semaine 3 : pipeline CI, fonctionnalités 1 à 8 (Responsable : Rihem)
 
 - [x] Jenkinsfile dans Git, job « Pipeline script from SCM »
 - [x] Build
